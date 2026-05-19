@@ -6,4 +6,5 @@ Homebrew tap for the Velocity CLI.
 brew tap kinarix/velocity
 brew install velocity
 
-The canonical formula lives in the velocity repository at Formula/velocity.rb and is mirrored here automatically on each release.
+The canonical formula lives in the velocity repository at Formula/velocity.rb
+and is mirrored here automatically on each release.
